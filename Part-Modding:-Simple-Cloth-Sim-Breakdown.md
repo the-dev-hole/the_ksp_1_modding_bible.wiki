@@ -3,10 +3,12 @@
 
 # Vertex group for pinning
 ![](https://media.discordapp.net/attachments/206472058228572162/1061290474096312350/Screenshot_2023-01-07_at_14.27.44.png?width=173&height=602)
+
 (tweak that around the objects attached to the arm so the wrinkles fold around them)
 
 # Collider 
 ![](https://media.discordapp.net/attachments/206472058228572162/1061290663037116446/Screenshot_2023-01-07_at_14.27.25.png?width=146&height=601)
+
 (has to have collision added to it in the physics panel)
 
 # Modifiers on the cloth mesh

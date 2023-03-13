@@ -1,16 +1,16 @@
 # Topology
-![](https://discord.com/channels/206181796164009984/206472058228572162/1061290435189932072)
+![](https://media.discordapp.net/attachments/206472058228572162/1061290434854396015/Screenshot_2023-01-07_at_14.27.04.png?width=209&height=603)
 
 # Vertex group for pinning
-![](https://discord.com/channels/206181796164009984/206472058228572162/1061290474381516811)
+![](https://media.discordapp.net/attachments/206472058228572162/1061290474096312350/Screenshot_2023-01-07_at_14.27.44.png?width=173&height=602)
 (tweak that around the objects attached to the arm so the wrinkles fold around them)
 
 # Collider 
-![](https://discord.com/channels/206181796164009984/206472058228572162/1061290663481704508)
+![](https://media.discordapp.net/attachments/206472058228572162/1061290663037116446/Screenshot_2023-01-07_at_14.27.25.png?width=146&height=601)
 (has to have collision added to it in the physics panel)
 
 # Modifiers on the cloth mesh
-![](https://discord.com/channels/206181796164009984/206472058228572162/1061290696419577877)
+![](https://media.discordapp.net/attachments/206472058228572162/1061290696390234182/Screenshot_2023-01-07_at_14.27.59.png?width=521&height=603)
 
 Use the 'silk' cloth preset and then change these
 

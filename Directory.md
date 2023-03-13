@@ -3,14 +3,8 @@ You make mods for ksp 1 by having a really good idea, then somebody makes it for
 
 # Relevant Pages
 ## Part Modding
--
--
--
+- [Simple Cloth Sim Breakdown](https://github.com/the-dev-hole/the_ksp_1_modding_bible/wiki/Part-Modding:-Simple-Cloth-Sim-Breakdown)
 ## Plugin Modding
 -
--
--
 ## Planet Modding
--
--
 -

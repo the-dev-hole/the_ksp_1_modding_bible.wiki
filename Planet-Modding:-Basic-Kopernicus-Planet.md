@@ -3,6 +3,9 @@
 ### Specifications
 By default, the heightmap should be an 8-bits/channel greyscale image.
 The height map represents the terrain of the Kopernicus body, from black (lowest point) to white (highest point).
+
+![voGUwDS](https://github.com/the-dev-hole/the_ksp_1_modding_bible/assets/17407129/63640cfa-2fa5-4118-a121-475afc1b5fc5)
+
 # Colour Map
 ## Colour Map, General
 ### Specifications

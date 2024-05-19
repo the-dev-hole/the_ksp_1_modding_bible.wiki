@@ -22,3 +22,13 @@ The ocean is denoted on the colour map by the alpha channel (1.0 = ocean, 0.0 = 
 ### Ocean Height
 The height of the ocean is determined by the offset of the final mesh.
 
+# Biome Map
+## Biome Map, General
+### Specifications
+A biome map should be an 8-bits/channel RGB image. Each unique colour on the image represents an individual biome, therefore it's important that no aliasing is used on the map, only solid pixels of one colour should be used.
+
+![image](https://github.com/the-dev-hole/the_ksp_1_modding_bible/assets/17407129/7f6ce85d-9e44-45de-89d7-370408f94b5b)
+![image](https://github.com/the-dev-hole/the_ksp_1_modding_bible/assets/17407129/634d7745-3cc9-4e0e-a992-5dbe97158cf3)
+
+
+

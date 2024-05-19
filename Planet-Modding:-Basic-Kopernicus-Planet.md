@@ -1,7 +1,7 @@
 # Getting Started
 ## Remove Stock Bodies
 The following ModuleManager patch will remove all stock bodies.
-`
+```
 @Kopernicus:FOR[MyPlanetMod]
 {
     !Body[Sun] {}
@@ -22,7 +22,7 @@ The following ModuleManager patch will remove all stock bodies.
     !Body[Pol] {}
     !Body[Dres] {}
 }
-`
+```
 
 # Height Map
 ## Height Map, General

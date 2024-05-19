@@ -1,3 +1,7 @@
 ## Ocean
-* The ocean is denoted on the colour map by the alpha channel (1.0 = ocean, 0.0 = not ocean).
-* The height of the ocean is determined by the offset of the final mesh.
+### Ocean Alpha Channel
+The ocean is denoted on the colour map by the alpha channel (1.0 = ocean, 0.0 = not ocean).
+![Hm7g5ss](https://github.com/the-dev-hole/the_ksp_1_modding_bible/assets/17407129/984aa881-a58a-40c0-9779-0fa7ef68809f)
+### Ocean Height
+The height of the ocean is determined by the offset of the final mesh.
+

@@ -1,6 +1,7 @@
 # Getting Started
 ## Remove Stock Bodies
 The following ModuleManager patch will remove all stock bodies.
+It should be saved to the same directory as the planet mod, replacing `MyPlanetMod` with the appropriate name.
 ```
 @Kopernicus:FOR[MyPlanetMod]
 {

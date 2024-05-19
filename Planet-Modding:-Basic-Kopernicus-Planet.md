@@ -1,3 +1,29 @@
+# Getting Started
+## Remove Stock Bodies
+The following ModuleManager patch will remove all stock bodies.
+`
+@Kopernicus:FOR[MyPlanetMod]
+{
+    !Body[Sun] {}
+    !Body[Kerbin] {}
+    !Body[Moho] {}
+    !Body[Duna] {}
+    !Body[Eve] {}
+    !Body[Ike] {}
+    !Body[Gilly] {}
+    !Body[Mun] {}
+    !Body[Minmus] {}
+    !Body[Jool] {}
+    !Body[Eeloo] {}
+    !Body[Laythe] {}
+    !Body[Vall] {}
+    !Body[Tylo] {}
+    !Body[Bop] {}
+    !Body[Pol] {}
+    !Body[Dres] {}
+}
+`
+
 # Height Map
 ## Height Map, General
 ### Specifications

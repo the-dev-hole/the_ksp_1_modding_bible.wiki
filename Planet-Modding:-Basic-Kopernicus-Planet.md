@@ -5,7 +5,7 @@ By default, the heightmap should be an 8-bits/channel greyscale image.
 # Colour Map
 ## Colour Map, General
 ### Specifications
-By default, the colour map should be an 8-bits/chanlle RGB. RGBA should be used if an alpha map is required (for oceans).
+By default, the colour map should be an 8-bits/channel RGB. RGBA should be used if an alpha map is required (for oceans).
 ### Gradient Map
 One way to produce a colour map, is to take the height map and apply a gradient mapping.
 A gradient map is set by mapping points along the gradient from darkest to lightest (e.g. at 25% of the way, it should be this shade of green).

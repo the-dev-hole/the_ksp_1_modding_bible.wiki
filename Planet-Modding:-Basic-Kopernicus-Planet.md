@@ -2,6 +2,7 @@
 ## Heigh Map, General
 ### Specifications
 By default, the heightmap should be an 8-bits/channel greyscale image.
+The height map represents the terrain of the Kopernicus body, from black (lowest point) to white (highest point).
 # Colour Map
 ## Colour Map, General
 ### Specifications

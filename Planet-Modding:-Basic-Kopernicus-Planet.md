@@ -3,8 +3,8 @@
 ### Gradient Map
 One way to produce a colour map, is to take the height map and apply a gradient mapping.
 A gradient map is set by mapping points along the gradient from darkest to lightest (e.g. at 25% of the way, it should be this shade of green).
-![](https://i.imgur.com/ejxZToL.png)
-![](https://i.imgur.com/2yBkdQi.png)
+![ejxZToL](https://github.com/the-dev-hole/the_ksp_1_modding_bible/assets/17407129/67ffbb64-1555-4688-a52e-3122fc5aebee)
+![2yBkdQi](https://github.com/the-dev-hole/the_ksp_1_modding_bible/assets/17407129/8e4d451a-4286-4867-b026-e83389ab843b)
 ## Colour Map, Ocean
 ### Ocean Alpha Channel
 The ocean is denoted on the colour map by the alpha channel (1.0 = ocean, 0.0 = not ocean).

@@ -48,6 +48,18 @@ The ocean is denoted on the colour map by the alpha channel (1.0 = ocean, 0.0 = 
 ![Hm7g5ss](https://github.com/the-dev-hole/the_ksp_1_modding_bible/assets/17407129/984aa881-a58a-40c0-9779-0fa7ef68809f)
 ### Ocean Height
 The height of the ocean is determined by the offset of the final mesh.
+Requirements:
+- $h_{max}$: Altitude of the highest peak in meters, which will be located in those pixels in your heightmap which are pure white. This parameter is up to you. Make your highest peak 1 meter! Make it 10 km!
+- $X \in [0, 255]$: At what pixel value you want to have the ocean shore. That means that in the heightmap, for every pixel which color is $\le X$ it will be in water. I recommend using a whole value and adding $0.5$ to it, so the shore lies between two pixel colors
+
+Calculations:
+- $r = \frac{h_{max}}{255 - X}$
+- VertexHeightMap `offset` will be $-(X·r)$
+- VertexHeightMap `deformity` will be $255·r$
+
+Additional notes:
+- The deepest point in the ocean will be the `offset` parameter
+- I haven't done oceans in a while, make sure to check the math is correct
 
 # Biome Map
 ## Biome Map, General

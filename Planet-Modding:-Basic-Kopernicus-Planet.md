@@ -65,6 +65,7 @@ VertexHeightMap
 }
 ```
 
+### Ocean Height Alternative (Credit, Pkmniako)
 Requirements:
 - $h_{max}$: Altitude of the highest peak in meters, which will be located in those pixels in your heightmap which are pure white. This parameter is up to you. Make your highest peak 1 meter! Make it 10 km!
 - $X \in [0, 255]$: At what pixel value you want to have the ocean shore. That means that in the heightmap, for every pixel which color is $\le X$ it will be in water. I recommend using a whole value and adding $0.5$ to it, so the shore lies between two pixel colors

@@ -48,7 +48,7 @@ The ocean is denoted on the colour map by the alpha channel (1.0 = ocean, 0.0 = 
 ![Hm7g5ss](https://github.com/the-dev-hole/the_ksp_1_modding_bible/assets/17407129/984aa881-a58a-40c0-9779-0fa7ef68809f)
 ### Ocean Height
 The height of the ocean is determined by the offset of the final mesh.
-Make sure your heightmap is fully normalised, then apply a deformity offset in `VertexHeightMap`
+Make sure your heightmap is fully normalised (i.e. it goes all the way from total black 0 to total white 255), then apply a deformity offset in `VertexHeightMap`
 
 The offset will be: `offset = -1 * (deformity * travel)` where `travel` is the % of the way you want the ocean level up the heightmap (e.g. a travel of 0.5 would be at exactly 50% grey on the height map)
 

@@ -32,8 +32,8 @@ For ease of setting up I keep the parent empty game object for each element righ
 
 ## Config
 
-To set up the cfg you can take a look at the BDB configs.
-https://github.com/CobaltWolf/Bluedog-Design-Bureau/blob/v1.7.0-Development/Gamedata/Bluedog_DB/Parts/SAF_Fairings/bluedog_Titan3E_PLF_SAF.cfg
+To set up the cfg you can take a look at the BDB configs as an example.
+https://github.com/CobaltWolf/Bluedog-Design-Bureau/blob/c197415ea74c9ec7e220d0d5a0919497b90b0f0d/Gamedata/Bluedog_DB/Parts/SAF_Fairings/bluedog_Titan3E_PLF_SAF.cfg#L107
 The fairing base and the fairing itself can be the same .mu or it can be separate. SAF is fine with that. (however for B9 part variants the fairings all need to be a single mu currently).
 segmentLength - is the length of the wall if present
 maxSegments - is the limit on how long the user can make the fairing.

@@ -8,4 +8,4 @@ You make mods for ksp 1 by having a really good idea, then somebody makes it for
 ## Plugin Modding
 -
 ## Planet Modding
--
+- [Basic Kopernicus Planet](https://github.com/the-dev-hole/the_ksp_1_modding_bible/wiki/Planet-Modding:-Basic-Kopernicus-Planet)

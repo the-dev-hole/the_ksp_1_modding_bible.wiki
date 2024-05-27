@@ -34,10 +34,15 @@ For ease of setting up I keep the parent empty game object for each element righ
 
 To set up the cfg you can take a look at the BDB configs as an example.
 https://github.com/CobaltWolf/Bluedog-Design-Bureau/blob/c197415ea74c9ec7e220d0d5a0919497b90b0f0d/Gamedata/Bluedog_DB/Parts/SAF_Fairings/bluedog_Titan3E_PLF_SAF.cfg#L107
+
 The fairing base and the fairing itself can be the same .mu or it can be separate. SAF is fine with that. (however for B9 part variants the fairings all need to be a single mu currently).
+
 segmentLength - is the length of the wall if present
+
 maxSegments - is the limit on how long the user can make the fairing.
+
 numSlices - whether the fairing splits into 2 or 3 etc
+
 shieldingBaseRadius - This one is important. It is the RADIUS such that the entire fairing at its MINIMUM size (including the base) is enclosed within that circle. For a fairing with no wallbase and a cone its just the height of the base + cone. For something with a wallbase and cap its the height of the base+wallbase+cone+cap etc. The wall is never included in this since they are always optional.
 
 ![Untitled](https://github.com/the-dev-hole/the_ksp_1_modding_bible/assets/17407129/12146a2e-2ac0-43af-9953-4c038242145a)

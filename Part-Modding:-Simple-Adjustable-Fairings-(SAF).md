@@ -35,6 +35,57 @@ For ease of setting up I keep the parent empty game object for each element righ
 To set up the cfg you can take a look at the BDB configs as an example.
 https://github.com/CobaltWolf/Bluedog-Design-Bureau/blob/c197415ea74c9ec7e220d0d5a0919497b90b0f0d/Gamedata/Bluedog_DB/Parts/SAF_Fairings/bluedog_Titan3E_PLF_SAF.cfg#L107
 
+```
+    MODULE
+      {
+          name = ModuleSimpleAdjustableFairing
+
+          segmentLength = 2.62615
+          maxSegments = 8
+          numSlices = 2
+
+          deploySpeed = 10
+
+          shieldingCenter = 0, 3.91232, 0
+          shieldingBaseRadius = 4.86
+
+          editorOpenOffset = 7.5, 0, 0
+	        stagingToggleEnabledEditor = true
+
+          WALL_BASE //4.48095
+          {
+              transformName = 3EWallbase
+              enabled = true
+              mass = 0.184
+              CoM = 0.65, 3.1876, 0
+              rootOffset = 0, 0.94768, 0
+          }
+
+          WALL //2.62615
+          {
+              transformName = 3EWall
+              mass = 0.107
+              CoM = 0.65, 6.71953, 0
+              rootOffset = 0, 5.42863, 0
+          }
+
+          CONE //3.09977
+          {
+              transformName = 3ECone
+              mass = 0.089
+              CoM = 0.65, 6.73, 0
+              rootOffset = 0, 5.42863, 0
+          }
+          CAP
+          {
+              transformName = 3ECap
+              mass = 0.001
+              CoM = 0, 8.5284, 0
+              rootOffset = 0, 8.5284, 0
+          }
+      }
+```
+
 The fairing base and the fairing itself can be the same .mu or it can be separate. SAF is fine with that. (however for B9 part variants the fairings all need to be a single mu currently).
 
 segmentLength - is the length of the wall if present

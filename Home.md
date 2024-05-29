@@ -8,7 +8,7 @@ You make mods for KSP 1 by having a really good idea, then somebody makes it for
 - [SAF Fairings](https://github.com/the-dev-hole/the_ksp_1_modding_bible/wiki/Simple-Adjustable-Fairings-(SAF))
 
 ### Part Modding Standards & Reference
-- [Asset Technical Standards](https://github.com/the-dev-hole/the_ksp_1_modding_bible/wiki/Asset-Technical-Standards)
+- [Asset Technical Standards](https://github.com/the-dev-hole/the_ksp_1_modding_bible/wiki/Part-Asset-Technical-Standards)
 
 ### Part Assets & Tools
 - [Blender Geometry Node Trees](https://github.com/the-dev-hole/the_ksp_1_modding_bible/wiki/Blender-geometry-node-trees)

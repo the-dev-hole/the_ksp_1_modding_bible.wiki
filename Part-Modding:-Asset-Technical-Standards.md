@@ -28,8 +28,11 @@ Covers general (re)stockalike standards as observed from the Restock and Restock
 * Minimum detail size: ~1.5cm
 
 ### Radial segment counts
-* Size 0.625m — 3.75m: 24
-* Size 5.0m and up: 36
+
+| Radial size(s) | Segment count |
+|----------------|---------------|
+| 0.625m—3.75m   | 24            |
+| 5.0m & up      | 36            |
 
 ## Engines
 
@@ -55,8 +58,11 @@ Encompassing all of Nertea’s Post Kerbin Mining Corporation, Near Future Techn
 * Minimum detail size: ~1.0cm
 
 ### Radial segment counts
-* Size 0.625m — 3.75m: 24
-* Size 5.0m and up: 36
+
+| Radial size(s) | Segment count |
+|----------------|---------------|
+| 0.625m—3.75m   | 24            |
+| 5.0m & up      | 36            |
 
 ## Engines
 

@@ -4,7 +4,7 @@ Here you'll find an index of downloadable geometry node trees for use in Blender
 
 Click the download link, then click "download raw file" to save the .blend file to your device.
 
-<img width="240" alt="firefox_EPch9NC3DT" src="https://github.com/the-dev-hole/the_ksp_1_modding_bible/assets/8596816/b8af18a2-a683-4acb-89a3-618e539ca172">
+<img width="360" alt="firefox_EPch9NC3DT" src="https://github.com/the-dev-hole/the_ksp_1_modding_bible/assets/8596816/b8af18a2-a683-4acb-89a3-618e539ca172">
 
 1. In Blender, choose File > Append...
 2. Navigate to the .blend file containing the geonode setup you wish to use and open it.
@@ -18,14 +18,14 @@ Blender auto-purges any data-block (like a shader or nodetree) if there is no ob
 
 To prevent this from happening, next to the name of the nodetree in the node editor or the modifier pane, click the small shield icon. This will assign a "fake" user, meaning that Blender will not purge the nodetree when you quit Blender, even if nothing in your scene is using it.
 
-<img width="640" alt="blender_JQSfakGrW3" src="https://github.com/the-dev-hole/the_ksp_1_modding_bible/assets/8596816/74a5f185-747b-4c7e-8bf8-e13a8e6341f3">
+<img width="360" alt="blender_JQSfakGrW3" src="https://github.com/the-dev-hole/the_ksp_1_modding_bible/assets/8596816/74a5f185-747b-4c7e-8bf8-e13a8e6341f3">
 
 
 # Pipe maker
 
 <img width="640" alt="blender_g094w5eBxH" src="https://github.com/the-dev-hole/the_ksp_1_modding_bible/assets/8596816/5c75e6cd-f3e6-426f-a64a-9d44b623aed2">
 
-[🔽 Kavs pipe maker.blend](../blob/main/Files/Kavs%20pipe%20maker.blend)
+**Download**: [📄Kavs pipe maker.blend](../blob/main/Files/Kavs%20pipe%20maker.blend)
 
 Create clean pipes with controllable curves. Perfect for engine parts!
 
@@ -46,7 +46,7 @@ Create clean pipes with controllable curves. Perfect for engine parts!
 
 <img width="640" alt="blender_qmPhS6j3dG" src="https://github.com/the-dev-hole/the_ksp_1_modding_bible/assets/8596816/44bfbc5f-efdd-433f-8679-5c13941c587d">
 
-[🔽 Kavs strut maker.blend](../blob/main/Files/Kavs%20strut%20maker.blend)
+**Download**: [📄Kavs strut maker.blend](../blob/main/Files/Kavs%20strut%20maker.blend)
 
 Use this geonode setup to produce struts with tapered ends.
 
@@ -58,4 +58,4 @@ Use this geonode setup to produce struts with tapered ends.
 ## Tips
 * The geonode setup will result in a number of extra loop cuts. You can easily remove these loop cuts by adding a **Decimate** modifier set to the **Planar** mode below the strut maker geonodes modifier.
 
-<img width="640" alt="Using Decimate modifier on strut" src="https://github.com/the-dev-hole/the_ksp_1_modding_bible/assets/8596816/b6ca3381-a0a3-4244-bbde-65a1c822db06">
+<img width="480" alt="Using Decimate modifier on strut" src="https://github.com/the-dev-hole/the_ksp_1_modding_bible/assets/8596816/b6ca3381-a0a3-4244-bbde-65a1c822db06">

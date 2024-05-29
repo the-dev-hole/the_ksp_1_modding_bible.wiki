@@ -12,6 +12,7 @@ You make mods for KSP 1 by having a really good idea, then somebody makes it for
 
 ### Part Assets & Tools
 - [Blender Geometry Node Trees](https://github.com/the-dev-hole/the_ksp_1_modding_bible/wiki/Blender-geometry-node-trees)
+- [Blender Procedural Shaders](https://github.com/the-dev-hole/the_ksp_1_modding_bible/wiki/Blender-procedural-shaders)
 
 ## Plugin Modding
 -

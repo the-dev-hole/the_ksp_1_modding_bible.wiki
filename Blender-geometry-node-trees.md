@@ -2,6 +2,10 @@ Here you'll find an index of downloadable geometry node trees for use in Blender
 
 # Instructions
 
+Click the download link, then click "download raw file" to save the .blend file to your device.
+
+<img width="240" alt="firefox_EPch9NC3DT" src="https://github.com/the-dev-hole/the_ksp_1_modding_bible/assets/8596816/b8af18a2-a683-4acb-89a3-618e539ca172">
+
 1. In Blender, choose File > Append...
 2. Navigate to the .blend file containing the geonode setup you wish to use and open it.
 3. Within the .blend file, open the folder named "NodeTree".

@@ -32,7 +32,7 @@ Covers general (re)stockalike standards as observed from the Restock and Restock
 | Radial size(s) | Segment count |
 |----------------|---------------|
 | 0.625m—3.75m   | 24            |
-| 5.0m & up      | 36            |
+| 5.0m & up      | 48            |
 
 ## Engines
 
@@ -62,7 +62,7 @@ Encompassing all of Nertea’s Post Kerbin Mining Corporation, Near Future Techn
 | Radial size(s) | Segment count |
 |----------------|---------------|
 | 0.625m—3.75m   | 24            |
-| 5.0m & up      | 36            |
+| 5.0m & up      | 48            |
 
 ## Engines
 

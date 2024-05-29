@@ -1,5 +1,3 @@
-[< Back to Directory](https://github.com/the-dev-hole/the_ksp_1_modding_bible/wiki/Directory)
-
 # Topology
 ![](https://media.discordapp.net/attachments/206472058228572162/1061290434854396015/Screenshot_2023-01-07_at_14.27.04.png?width=209&height=603)
 

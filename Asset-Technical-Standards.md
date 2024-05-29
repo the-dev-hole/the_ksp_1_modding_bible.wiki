@@ -1,0 +1,71 @@
+This is an unofficial specification of model & texture technical standards based on observations of existing models and standards, consolidated onto one page.
+
+Blank boxes denote no data collected so far—contributions appreciated!
+
+# Definitions
+* **Texel density**: The relative resolution of textures, usually given in pixels per metre (px/m).
+* **Radial size**: Size category/diameter of the part.
+* **Radial segment counts**: Number of segments that make up a circle or cylinder of this radial size. Usually a multiple of 12.
+* **Minimum detail size**: Typical smallest length of an edge in the mesh. Any smaller details should be done as part of a normal map instead.
+
+## Engine-specific
+* **Typical polycount**: Typical number of triangles in a given variant. Measured by importing a model into Blender using Taniwah's .mu addon, and reading the triangle count. If multiple variants exist, all other meshes are hidden to limit the count to just the default variant.\
+* **Engine shroud thickness**: Typical thickness of engine boattails or autoshrouds.
+* **Engine shroud bevel**: Typical bevel applied to the top and bottom rims of an engine autoshroud. Given as a height × depth dimension.
+* **Ring thickness**: Typical thickness of the engine mounting ring.
+* **Ring height**: Typical height of the engine mounting ring.
+* **Ring strut radius**: Typical radius of round strut connectors found on many engine ring mounts.
+* **Ring truss sides**: Typical segment count for round struts found on many engine ring mounts.
+
+# Restock
+Covers general (re)stockalike standards as observed from the Restock and Restock Plus projects. These should be treated as a general quality baseline of KSP parts done in a stockalike style. The official Restock technical standard can be found [here](https://github.com/PorktoberRevolution/ReStocked/wiki/Technical-Standards).
+
+## Texel density
+* Minimum 200px/m
+* Maximum 300px/m
+
+## General model
+* Minimum detail size: ~1.5cm
+
+### Radial segment counts
+* Size 0.625m — 3.75m: 24
+* Size 5.0m and up: 36
+
+## Engines
+
+| Radial size | Typical polycount |
+|-------------|-------------------|
+| 0.625m      |                   |
+| 1.25m       |                   |
+| 1.875m      | < 11,000          |
+| 2.5m        | < 16,000          |
+| 3.75m       |                   |
+| 5.00m       |                   |
+| 7.5m        |                   |
+
+# PKMC-suite
+Encompassing all of Nertea’s Post Kerbin Mining Corporation, Near Future Technologies, and CryoEngines mod packs. Higher detail than their Restock counterparts, with denser textures and detail.
+
+## Texel density
+* Minimum 250px/m
+* Typical 300-350px/m
+* Maximum 400px/m
+
+## General model
+* Minimum detail size: ~1.0cm
+
+### Radial segment counts
+* Size 0.625m — 3.75m: 24
+* Size 5.0m and up: 36
+
+## Engines
+
+| Radial size | Typical polycount | Shroud thickness | Shroud bevel | Ring thickness | Ring height | Ring truss radius | Ring truss sides |
+|-------------|-------------------|------------------|--------------|----------------|-------------|-------------------|------------------|
+| 0.625m      | < 5,000           | ~3cm             | None         |~5.5cm          | 9.0cm       | ~1.2cm            | 6                |
+| 1.25m       | < 8,000           | ~6cm             | None         | 10.0cm         | 12.5cm      | ~2.5cm            | 6                |
+| 1.875m      | < 12,000          | ~10cm            | None         | 12.5cm         | 20.0cm      | ~3.5cm            | 8                |
+| 2.5m        | < 25,000          | ~12cm            | ~4×4cm       | 16.0cm         | 20.0cm      | ~3.5cm            | 8                |
+| 3.75m       | < 30,000          | ~12cm            | ~2×10cm      | 16.0cm         | 22.0cm      | ~4.0cm            | 8                |
+| 5.0m        |                   |                  |              |                |             |                   |                  |
+| 7.5m        |                   |                  |              |                |             |                   |                  |

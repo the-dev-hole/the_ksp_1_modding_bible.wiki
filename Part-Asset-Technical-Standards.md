@@ -58,6 +58,8 @@ Encompassing all of Nertea’s Post Kerbin Mining Corporation, Near Future Techn
 
 ## General model
 * Minimum detail size: ~1.0cm
+* **Minimum segment count (round profiles)**: 6
+* **Minimum segment count (hard-edge profiles)**: 4
 
 ### Radial segment counts
 

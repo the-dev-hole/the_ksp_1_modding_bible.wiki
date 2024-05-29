@@ -25,7 +25,9 @@ Covers general (re)stockalike standards as observed from the Restock and Restock
 * Maximum 300px/m
 
 ## General model
-* Minimum detail size: ~1.5cm
+* **Minimum detail size**: ~1.5cm
+* **Minimum segment count (round profiles)**: 6
+* **Minimum segment count (hard-edge profiles)**: 4
 
 ### Radial segment counts
 

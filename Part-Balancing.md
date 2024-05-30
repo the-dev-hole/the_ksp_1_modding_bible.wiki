@@ -21,7 +21,6 @@ For solid rocket motors, it is suggested to use the formula in the linked google
 
 https://docs.google.com/spreadsheets/d/1erPqp2mmBiJxMe7bn6QXr5Ig4-RFgQtT2nIiW0XrOuc/edit?usp=sharing
 
-#### How to use
 * Select the ``SRB`` tab in the linked spread sheet.
 * Enter real world values for propellant mass, sea level and vacuum Isp, and vacuum thrust in the green cells.
 * Use the resulting values for in game thrust, fuel units, cost etc from the resulting blue cells in your config.

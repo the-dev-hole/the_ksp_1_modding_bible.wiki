@@ -79,3 +79,28 @@ Encompassing all of Nertea’s Post Kerbin Mining Corporation, Near Future Techn
 | 3.75m       | < 30,000          | ~12cm            | ~2×10cm      | 16.0cm         | 22.0cm      | ~4.0cm            | 8                |
 | 5.0m        |                   |                  |              |                |             |                   |                  |
 | 7.5m        |                   |                  |              |                |             |                   |                  |
+
+# Bluedog Design Bureau
+Extremely large part pack (over 1000 parts) focusing on historical US rockets and spacecraft. Strict adherence to texel density standard standards and lot of UV tricks are used to try to maximise efficiency as far as possible.
+
+## Texel density
+* 200px/m for most rockets and engines
+* 300px/m for space probes, science parts and capsules/service modules.
+
+In order to represent the proportions of historical rockets, new part diameters not extant in stock are used in BDB and other historical mods. The general rule of thumb is to scale down real world dimensions by a factor of 0.625x and then round to the nearest stock or community standard diameter.
+
+### Stack diameters and Radial segment counts used
+
+| Radial size(s) | Segment count |
+|----------------|---------------|
+| 0.3125m         | 24            |
+| 0.625m          | 24            |
+| 0.9375m         | 24            |
+| 1.25m           | 24            |
+| 1.5m            | 24            |
+| 1.875m          | 24            |
+| 2.5m            | 24            |
+| 3.125m          | 24            |
+| 3.75m     | 24            |
+| 4.25m     | 36            |
+| 6.25m     | 48            |

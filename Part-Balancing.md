@@ -38,7 +38,7 @@ The Bluedog Design Bureau tank worksheet is used by several other historical par
 https://docs.google.com/spreadsheets/d/1erPqp2mmBiJxMe7bn6QXr5Ig4-RFgQtT2nIiW0XrOuc/edit?usp=sharing
 
 * Select ``LF/Oxidizer Tanks`` tab
-* Fill the green cells, entering the _in game_ height and diameter of your tank. If the tank is conical enter the top diameter in column E.
+* Fill the green cells ``B``, ``C`` and ``E`` entering the _in game_ height and diameter of your tank. If the tank is conical enter the top diameter in column E.
 * Use values in blue cells for your config.
 * Orange cell in column Q will give a range for appropriate cost. Based on this, manually enter a cost you feel is appropriate into purple cell in column AA. If the value falls within the range in column Q and does not produce a negative (red) result in column AC, use this figure for your cost in the part config.
 

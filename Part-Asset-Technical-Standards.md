@@ -81,7 +81,7 @@ Encompassing all of Nertea’s Post Kerbin Mining Corporation, Near Future Techn
 | 7.5m        |                   |                  |              |                |             |                   |                  |
 
 # Bluedog Design Bureau
-Extremely large part pack (over 1000 parts) focusing on historical US rockets and spacecraft. Strict adherence to texel density standard standards and lot of UV tricks are used to try to maximise efficiency as far as possible.
+Extremely large part pack (over 1000 parts) focusing on historical US rockets and spacecraft. Strict adherence to texel density standards and lot of UV tricks are used to try to maximise efficiency as far as possible.
 
 ## Texel density
 * 200px/m for most rockets and engines

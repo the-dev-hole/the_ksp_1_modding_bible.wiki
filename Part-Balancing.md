@@ -8,7 +8,7 @@ When it comes to balancing historical part mods you may have heard of balancing 
 
 However if you then try to build the actual rockets these parts are based on, you will likely find them overpowered. This is because **_the stock gameplay experience is an inherently overpowered balance._** This is so that the game is easier and more accessible. What you will find then is that if you place these parts into a system that's roughly 2.5x to 2.7x the stock system, the rockets will broadly fly a similar profile to their real world counterparts. For example a Titan II balanced with these rules can send a Gemini almost to the moon at stock scale but can only just barely send Gemini to low Kerbin orbit at 2.5x just like the real thing.
 
-## Balancing engine performance
+## Engine performance
 
 ### Liquid Rocket Engines
 * For Isp, use the real values where available or estimate what might be likely.
@@ -22,6 +22,26 @@ For solid rocket motors, it is suggested to use the formula in the linked google
 https://docs.google.com/spreadsheets/d/1erPqp2mmBiJxMe7bn6QXr5Ig4-RFgQtT2nIiW0XrOuc/edit#gid=421973606
 
 #### How to use
-* Select the SRB tab in the linked spread sheet.
+* Select the ``SRB`` tab in the linked spread sheet.
 * Enter real world values for propellant mass, sea level and vacuum Isp, and vacuum thrust in the green cells.
 * Use the resulting values for in game thrust, fuel units, cost etc from the resulting blue cells in your config.
+
+## Fuel tanks
+
+There are two approaches to balancing fuel tanks:
+* Configure the tank with a similar amount of fuel as a stock tank of the same size. Since KSP parts are 62.5% the size of their IRL counterparts, and if you followed the rules above for engines your rocket should roughly perform similar to their IRL counterpart with this approach.
+* If the above performance is not satisfactory or you wish for more accuracy you could try a total propellant quantity in game that is 20% of the real world propellant mass.
+
+### Balance similar to stock tanks
+
+The Bluedog Design Bureau tank worksheet is used by several other historical part mods for this purpose. You may also follow the guidance (pending) in the general stockalike mod balancing section.
+https://docs.google.com/spreadsheets/d/1erPqp2mmBiJxMe7bn6QXr5Ig4-RFgQtT2nIiW0XrOuc/edit?usp=sharing
+
+* Select ``LF/Oxidizer Tanks`` tab
+* Fill the green cells, entering the _in game_ height and diameter of your tank. If the tank is conical enter the top diameter in column E.
+* Use values in blue cells for your config.
+* Orange cell in column Q will give a range for appropriate cost. Based on this, manually enter a cost you feel is appropriate into purple cell in column AA. If the value falls within the range in column Q and does not produce a negative (red) result in column AC, use this figure for your cost in the part config.
+
+
+### additional notes on tweaking performance
+[pending]

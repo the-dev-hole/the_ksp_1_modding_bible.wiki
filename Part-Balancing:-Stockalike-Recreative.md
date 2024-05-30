@@ -1,4 +1,4 @@
-This balancing guide pertains to the balancing of stockalike mods aimed at recreation of present or past spacecraft, including:
+This balancing guide pertains to the balancing of stockalike mods aimed at the recreation of present or past real-world spacecraft, including:
 * Blue Dog Design Bureau (BDB)
 * Tantares
 * Commonwealth

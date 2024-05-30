@@ -15,9 +15,9 @@ However if you then try to build the actual rockets these parts are based on, yo
 * For thrust, generally 1/4 of the real world value is used for sea level engines, and 1/2 the IRL thrust for vacuum optimised engines. Some mods such as Bluedog Design Bureau use 1/4 of IRL for vacuum engines as well. This is mainly since some engines have both sea level and vacuum versions, and some engines which fulfill the sustainer role splits the difference between being sea level optimised and vacuum optimised. Using 1/4 thrust for all types simplifies matters. The downside is such engines might seem a little under-powered compared to stock parts but the performance will feel more realistic :)
 * Mass balancing is tricky with no real consistent rules. Some modders use a mass figure that will give 2/3 of the real engines' thrust to weight ratio. Bluedog Design Bureau uses a range of 15-36 TWR with a mass figure being chosen at discretion which will give an appropriate feeling TWR for the engine considering its role. For example on the upper end for high thrust booster engines. For really small engines or engines which are part of landers, you may have to increase the thrust beyond these rules, sometimes even higher than the real world value! Don't forget, playability is more important than absolute realism.
 
-### Solid rocket boosters
+### Solid rocket motors
 
-For solid rocket motors, it is suggested to use the formula in the linked google spreadsheet. Made a duplicate of the sheet so you get your own editable copy. The formula was created by Bluedog Design Bureau contributor JSO.
+For solid rocket motors, it is suggested to use the formula in the linked google spreadsheet. Make a duplicate of the sheet so you get your own editable copy. The formula was created by Bluedog Design Bureau contributor JSO and works for both lower and upper stage solid motors.
 
 https://docs.google.com/spreadsheets/d/1erPqp2mmBiJxMe7bn6QXr5Ig4-RFgQtT2nIiW0XrOuc/edit?usp=sharing
 
@@ -33,7 +33,7 @@ There are two approaches to balancing fuel tanks:
 
 ### Balance similar to stock tanks
 
-The Bluedog Design Bureau tank worksheet is used by several other historical part mods for this purpose. You may also follow the guidance (pending) in the general stockalike mod balancing section.
+The Bluedog Design Bureau tank worksheet is used by several other historical part mods for this purpose. Make a duplicate of the sheet so you get your own editable copy. You may also follow the guidance (pending) in the general stockalike mod balancing section.
 
 https://docs.google.com/spreadsheets/d/1erPqp2mmBiJxMe7bn6QXr5Ig4-RFgQtT2nIiW0XrOuc/edit?usp=sharing
 

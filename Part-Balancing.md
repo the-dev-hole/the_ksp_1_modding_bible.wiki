@@ -19,7 +19,7 @@ However if you then try to build the actual rockets these parts are based on, yo
 
 For solid rocket motors, it is suggested to use the formula in the linked google spreadsheet. Made a duplicate of the sheet so you get your own editable copy. The formula was created by Bluedog Design Bureau contributor JSO.
 
-https://docs.google.com/spreadsheets/d/1erPqp2mmBiJxMe7bn6QXr5Ig4-RFgQtT2nIiW0XrOuc/edit#gid=421973606
+https://docs.google.com/spreadsheets/d/1erPqp2mmBiJxMe7bn6QXr5Ig4-RFgQtT2nIiW0XrOuc/edit?usp=sharing
 
 #### How to use
 * Select the ``SRB`` tab in the linked spread sheet.
@@ -30,7 +30,7 @@ https://docs.google.com/spreadsheets/d/1erPqp2mmBiJxMe7bn6QXr5Ig4-RFgQtT2nIiW0Xr
 
 There are two approaches to balancing fuel tanks:
 * Configure the tank with a similar amount of fuel as a stock tank of the same size. Since KSP parts are 62.5% the size of their IRL counterparts, and if you followed the rules above for engines your rocket should roughly perform similar to their IRL counterpart with this approach.
-* If the above performance is not satisfactory or you wish for more accuracy you could try a total propellant quantity in game that is 20% of the real world propellant mass.
+* If the above performance is not satisfactory or you wish for more accuracy you could try a total propellant quantity in game that is 20% of the real world propellant mass. The result from this approach might be a little out of line with stock tanks but not hugely so.
 
 ### Balance similar to stock tanks
 
@@ -42,6 +42,13 @@ https://docs.google.com/spreadsheets/d/1erPqp2mmBiJxMe7bn6QXr5Ig4-RFgQtT2nIiW0Xr
 * Use values in blue cells for your config.
 * Orange cell in column Q will give a range for appropriate cost. Based on this, manually enter a cost you feel is appropriate into purple cell in column AA. If the value falls within the range in column Q and does not produce a negative (red) result in column AC, use this figure for your cost in the part config.
 
+### 20% of IRL propellant mass
+https://docs.google.com/spreadsheets/d/1erPqp2mmBiJxMe7bn6QXr5Ig4-RFgQtT2nIiW0XrOuc/edit?usp=sharing
+* If you know the real world propellant mass, use ``LF/Oxidizer Tanks``
+* Replace the formula in column ``L`` with a value that will give 20% of the real mass in column ``M``. Use the output from the blue cells as above.
+
+### Other fuels and special tank types
+[pending]
 
 ### additional notes on tweaking performance
 [pending]

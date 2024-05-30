@@ -7,7 +7,7 @@ Ensure you're familiar with general stockalike balancing principles first before
 
 ## Tools
 
-* [The BDB Historical Part Balance Spreadsheet](https://docs.google.com/spreadsheets/d/1erPqp2mmBiJxMe7bn6QXr5Ig4-RFgQtT2nIiW0XrOuc/edit?usp=sharing)is used as the standard for calculating parts balance across recreative mods. The provided link is to a view-only version of the file, so make a copy to your own Google Drive first in order to edit and use the calculator yourself.
+* [The BDB Historical Part Balance Spreadsheet](https://docs.google.com/spreadsheets/d/1erPqp2mmBiJxMe7bn6QXr5Ig4-RFgQtT2nIiW0XrOuc/edit?usp=sharing) is used as the standard for calculating parts balance across recreative mods. The provided link is to a view-only version of the file, so make a copy to your own Google Drive first in order to edit and use the calculator yourself.
 
 
 # Engine performance

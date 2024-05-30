@@ -35,6 +35,7 @@ There are two approaches to balancing fuel tanks:
 ### Balance similar to stock tanks
 
 The Bluedog Design Bureau tank worksheet is used by several other historical part mods for this purpose. You may also follow the guidance (pending) in the general stockalike mod balancing section.
+
 https://docs.google.com/spreadsheets/d/1erPqp2mmBiJxMe7bn6QXr5Ig4-RFgQtT2nIiW0XrOuc/edit?usp=sharing
 
 * Select ``LF/Oxidizer Tanks`` tab
@@ -43,7 +44,9 @@ https://docs.google.com/spreadsheets/d/1erPqp2mmBiJxMe7bn6QXr5Ig4-RFgQtT2nIiW0Xr
 * Orange cell in column Q will give a range for appropriate cost. Based on this, manually enter a cost you feel is appropriate into purple cell in column AA. If the value falls within the range in column Q and does not produce a negative (red) result in column AC, use this figure for your cost in the part config.
 
 ### 20% of IRL propellant mass
+
 https://docs.google.com/spreadsheets/d/1erPqp2mmBiJxMe7bn6QXr5Ig4-RFgQtT2nIiW0XrOuc/edit?usp=sharing
+
 * If you know the real world propellant mass, use ``LF/Oxidizer Tanks``
 * Replace the formula in column ``L`` with a value that will give 20% of the real mass in column ``M``. Use the output from the blue cells as above.
 

@@ -29,4 +29,4 @@ Courtesy of TripleChii, a TWR/Isp graph mapping all stock engines as well as tho
 
 # Genre-specific balancing theory
 
-* **[Part Balancing: Stockalike Recreative](https://github.com/the-dev-hole/the_ksp_1_modding_bible/wiki/Part-Balancing:-Stockalike-Recreative) covers mods that aim to facilitate recreations of real-world spacecraft, past or present. Includes Blue Dog Design Bureau, Tantares, etc.
+* **[Part Balancing: Stockalike Recreative](https://github.com/the-dev-hole/the_ksp_1_modding_bible/wiki/Part-Balancing:-Stockalike-Recreative)** covers mods that aim to facilitate recreations of real-world spacecraft, past or present. Includes Blue Dog Design Bureau, Tantares, etc.

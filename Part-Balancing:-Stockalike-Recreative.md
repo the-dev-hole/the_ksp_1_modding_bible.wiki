@@ -3,7 +3,7 @@ This balancing guide pertains to the balancing of stockalike mods aimed at the r
 * Tantares
 * Commonwealth
 
-Ensure you're familiar with general stockalike balancing principles first before continuing.
+Ensure you're familiar with [general stockalike balancing principles](https://github.com/the-dev-hole/the_ksp_1_modding_bible/wiki/General-Stockalike-Part-Balancing) first before continuing.
 
 ## Tools
 

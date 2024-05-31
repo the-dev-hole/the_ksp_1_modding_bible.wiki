@@ -65,7 +65,7 @@ The Bluedog Design Bureau tank worksheet is used by several other historical par
 * Cryogenic fuels however, have lower density. If you modeled a rocket stage based on a real cryogenic rocket and then filled the calculated volume with dense LFO, the stage would have far too much performance. Giving the cryogenic engines real world ISP with LFO would also be problematic. Nerfing the ISP to something lower still doesn't solve the problem entirely since the stage has too much propellant mass. These problems are present in the Saturn V derived parts in the Making History expansion for KSP!
 * Therefore it is recommended to use cryogenic fuel resources as defined in Community Resource Pack for ``Liquid Methane + Oxygen`` and ``Liquid Hydrogen + Oxygen`` combinations. As with kerolox, the ``Liquid Oxygen`` portion will continue to be represented by default ``Oxidizer`` in game.
 * The fuel to oxidizer ratio from Nertea's CryoTanks mod should be used. ``15:1`` for ``LH2+Oxidzer`` and ``3:1`` for ``Methane+Oxidizer``
-* To configure your tank, use the **LF/Oxidizer Tanks** tab in the BDB spreadsheet. Calculate the volume of your tank as if it were an LFO tank.
+* To configure your tank, use the **LF/Oxidizer Tanks** tab in the BDB spreadsheet. Calculate the volume of your tank as if it were an LFO tank. Note the total fuel units (LF+O) figure in column ``L``.
 * Take the figure from column ``L`` and paste into the green ``size`` cell in the **Tank Type Worksheet** for the relevant tank type. Use the output from the blue cells in your config.
 * Alternatively if using the 20% method, experiment with a value directly in the **Tank Type Worksheet** until you get close to the desired propellant mass in the purple cell.
 

@@ -14,6 +14,10 @@ You make mods for KSP 1 by having a really good idea, then somebody makes it for
 - [Blender Geometry Node Trees](https://github.com/the-dev-hole/the_ksp_1_modding_bible/wiki/Blender-geometry-node-trees)
 - [Blender Procedural Shaders](https://github.com/the-dev-hole/the_ksp_1_modding_bible/wiki/Blender-procedural-shaders)
 
+### Part Balancing
+- [General Stockalike Part Balancing](https://github.com/the-dev-hole/the_ksp_1_modding_bible/wiki/General-Stockalike-Part-Balancing)
+- [Part Balancing: Stockalike Recreative](https://github.com/the-dev-hole/the_ksp_1_modding_bible/wiki/Part-Balancing:-Stockalike-Recreative)
+
 ## Plugin Modding
 -
 

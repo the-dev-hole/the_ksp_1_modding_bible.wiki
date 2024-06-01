@@ -1,5 +1,12 @@
 A compendium of UV unwrapping techniques useful for creating clean, workable UV maps for texturing.
 
+# Recommended Addons
+
+Blender is by far the most popular 3D modelling software of choice for most KSP modders. However, its default UV manipulation tools can be a bit lackluster. It is highly recommended to use the following add-ons to which will make your UV unwrapping experience much more pleasant.
+
+* TexTools https://github.com/franMarz/TexTools-Blender/releases
+* TexelDensityChecker (pay what you want, can be zero) https://mrven.gumroad.com/l/CEIOR
+
 # Unwrapping cylinders
 
 It’s recommended that for simple cylindrical objects, the UV map should be straightened to an equirectangular projection to make it easier to work with in a raster image editor. Unwrapping surfaces as rectangular islands also lets you pack each texture more efficiently, reducing texture resolution and saving on performance. Unfortunately, auto UV unwrap and even "smart" UV unwraps end up with strange mangled shapes that are tricky to work with.

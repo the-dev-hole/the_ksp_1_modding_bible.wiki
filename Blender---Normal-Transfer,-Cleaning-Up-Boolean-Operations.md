@@ -50,6 +50,9 @@ Select the faces of the surface that the transfer will be applied to, then assig
 Apply a data transfer modifier to the cut mesh. This should use the clean mesh as the source, and only affect the group you assigned the previous faces to - this ensures that only the selected faces are cleaned up. 
 
 
+Set the mode to "Face Corner Data" and the secondary mode to "Custom Normals".
+
+
 "Nearest face interpolated" means that each vertex will take the normal of the closest matching vertex on the clean mesh - which is why it was important to delete the top and bottom faces of the clean mesh.
 
 

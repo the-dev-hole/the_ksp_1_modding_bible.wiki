@@ -45,11 +45,11 @@ Note: Some bulkhead profile standards break down at large sizes, sometimes being
 
 \* 1.875m was a very common community size before the Making History DLC introduced it officially.
 
-† 4.25m was introduced in BDB, the unusual segment count of 36 was used to fit in with KSP2 standards with the expectation they would be ported :/
+† 4.25m was introduced in BDB. The unusual segment count of 36 was used to fit in with KSP2 standards with the expectation they would be ported.
 
-‡ The very close diameters of 4.375m and 4.25m exist due to a lack of coordination in this instance. Its a long and tragic tale.
+‡ The very close diameters of 4.375m and 4.25m exist due to a long-winded, tragic lack of coordination.
 
-★ 5m diameter parts was a common modded size before being officially introduced in the Making History DLC. The community standard had been 48 sides while Squad made the MH parts at 24 sides. It is strongly suggested to use the community standard of 48 sides.
+★ 5m was a common community size before being officially introduced in the Making History DLC. The community standard had been 48 sides while Squad made the MH parts at 24 sides. It is strongly recommended to use the community standard of 48 sides.
 
 
 # Restock
@@ -124,9 +124,9 @@ Extremely large part pack (over 1000 parts) focusing on historical US rockets an
 
 In order to represent the proportions of historical rockets, new part diameters not extant in stock are used in BDB and other historical mods. The general rule of thumb is to scale down real world dimensions by a factor of 0.625x and then round to the nearest stock or community standard diameter.
 
-### Stack diameters and Radial segment counts used
+### Radial segment counts
 
-| Radial size(s) | Segment count |
+| Radial size    | Segment count |
 |----------------|---------------|
 | 0.3125m         | 24            |
 | 0.625m          | 24            |

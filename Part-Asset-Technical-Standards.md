@@ -17,6 +17,35 @@ Blank boxes denote no data collected so far—contributions appreciated!
 * **Ring strut radius**: Typical radius of round strut connectors found on many engine ring mounts.
 * **Ring truss sides**: Typical segment count for round struts found on many engine ring mounts.
 
+# Radial sizes
+
+### Radial segment counts
+
+| Radial size    | Segment count | Bulkhead Profile | Usage |
+|----------------|---------------|----------------|---------------|
+| 0.3125m         | 24            | Size00        | Modded (rare) |
+| 0.625m          | 24            | Size0         | Stock |
+| 0.9375m         | 24            | Size0p5       | Modded (common) |
+| 1.25m           | 24            | Size1         | stock |
+| 1.5m            | 24            | Size1p2       | Modded (rare)|
+| 1.875m          | 24            | Size1p5       | Making History DLC* |
+| 2.25m           | 24            |               | Modded (rare) |
+| 2.5m            | 24            | Size2         | Stock |
+| 3.125m          | 24            | Size2p5       | Modded (common) |
+| 3.5m            | 24            |               | Modded (rare) |
+| 3.75m           | 24            | Size3         | Rare |
+| 4.25m           | 36**          | Size3p4       | Modded (rare)|
+| 4.375m***       | 48            |               | Modded (rare)|
+| 5m              | 48****        | Size 4        | Making History DLC |
+| 6.25m           | 48            | Size 4p5      | Modded (rare) |
+| 7.5m            | 48            | Size 5.       | Modded (rare) |
+
+* 1.875m was a very common community size before the Making History DLC introduced it officially.
+** 4.25m was introduced in BDB, the unusual segment count of 36 was used to fit in with KSP2 standards with the expectation they would be ported :/
+*** The very close diameters of 4.375m and 4.25m exist due to a lack of coordination in this instance. Its a long and tragic tale.
+**** 5m diameter parts was a common modded size before being officially introduced in the Making History DLC. The community standard had been 48 sides while Squad made the MH parts at 24 sides. It is strongly suggested to use the community standard of 48 sides.
+
+
 # Restock
 Covers general (re)stockalike standards as observed from the Restock and Restock Plus projects. These should be treated as a general quality baseline of KSP parts done in a stockalike style. The official Restock technical standard can be found [here](https://github.com/PorktoberRevolution/ReStocked/wiki/Technical-Standards).
 

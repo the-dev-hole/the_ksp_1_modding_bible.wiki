@@ -47,7 +47,7 @@ Note: Some bulkhead profile standards break down at large sizes, sometimes being
 
 † 4.25m was introduced in BDB. The unusual segment count of 36 was used to fit in with KSP2 standards with the expectation they would be ported.
 
-‡ The very close diameters of 4.375m and 4.25m exist due to a long-winded, tragic lack of coordination.
+‡ The very close diameters of 4.375m and 4.25m exist due to a long-winded, tragic lack of coordination. It is recommended to use 4.25m going forward.
 
 § 5m was a common community size before being officially introduced in the Making History DLC. The community standard had been 48 sides while Squad made the MH parts at 24 sides. It is strongly recommended to use the community standard of 48 sides.
 

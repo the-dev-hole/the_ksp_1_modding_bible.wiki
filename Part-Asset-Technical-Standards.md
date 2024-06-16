@@ -29,27 +29,27 @@ Blank boxes denote no data collected so far—contributions appreciated!
 | 1.25m           | 24            | size1         | Stock |
 | 1.5m            | 24            | size1p2       | Modded (BDB Gemini, Thor/Delta) |
 | 1.625m          | 24            | size1p3       | Modded (Tantares Soyuz) |
-| 1.875m          | 24            | size1p5       | Making History DLC\* |
+| 1.875m          | 24            | size1p5       | Making History DLC¹ |
 | 2.25m           | 24            | size1p8       | Modded (Tantares, Photon Corp SSRBs) |
 | 2.5m            | 24            | size2         | Stock |
 | 3.125m          | 24            | size2p5       | Modded (BDB, ORANGES, KODS) |
 | 3.5m            | 24            |               | Modded (uncommon use) |
 | 3.75m           | 24            | size3         | Stock |
-| 4.25m           | 36†           | size3p4       | Modded (BDB)|
-| 4.375m‡         | 48            |               | Modded (uncommon use) |
-| 5m              | 48★          | size4         | Making History DLC |
+| 4.25m           | 36²           | size3p4       | Modded (BDB)|
+| 4.375m³         | 48            |               | Modded (uncommon use) |
+| 5m              | 48⁴          | size4         | Making History DLC |
 | 6.25m           | 48            | size4p5/size5 | Modded (BDB/Tantares) |
 | 7.5m            | 48            | size5/size6 | Modded (NFLV/Tantares) |
 
 Note: Some bulkhead profile standards break down at large sizes, sometimes being "next logical size up" vs the standard set by stock sizes 1-4 of "multiples of 1.25"
 
-\* 1.875m was a very common community size before the Making History DLC introduced it officially.
+¹ 1.875m was a very common community size before the Making History DLC introduced it officially.
 
-† 4.25m was introduced in BDB. The unusual segment count of 36 was used to fit in with KSP2 standards with the expectation they would be ported.
+² 4.25m was introduced in BDB. The unusual segment count of 36 was used to fit in with KSP2 standards with the expectation they would be ported.
 
-‡ The very close diameters of 4.375m and 4.25m exist due to a long-winded, tragic lack of coordination.
+³ The very close diameters of 4.375m and 4.25m exist due to a long-winded, tragic lack of coordination.
 
-★ 5m was a common community size before being officially introduced in the Making History DLC. The community standard had been 48 sides while Squad made the MH parts at 24 sides. It is strongly recommended to use the community standard of 48 sides.
+⁴ 5m was a common community size before being officially introduced in the Making History DLC. The community standard had been 48 sides while Squad made the MH parts at 24 sides. It is strongly recommended to use the community standard of 48 sides.
 
 
 # Restock

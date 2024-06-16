@@ -28,25 +28,25 @@ Blank boxes denote no data collected so far—contributions appreciated!
 | 0.9375m         | 24            | Size0p5       | Modded (common) |
 | 1.25m           | 24            | Size1         | stock |
 | 1.5m            | 24            | Size1p2       | Modded (rare)|
-| 1.875m          | 24            | Size1p5       | Making History DLC★ |
+| 1.875m          | 24            | Size1p5       | Making History DLC‡ |
 | 2.25m           | 24            |               | Modded (rare) |
 | 2.5m            | 24            | Size2         | Stock |
 | 3.125m          | 24            | Size2p5       | Modded (common) |
 | 3.5m            | 24            |               | Modded (rare) |
 | 3.75m           | 24            | Size3         | Rare |
-| 4.25m           | 36★★          | Size3p4       | Modded (rare)|
-| 4.375m★★★        | 48            |               | Modded (rare)|
-| 5m              | 48★★★★         | Size4         | Making History DLC |
+| 4.25m           | 36‡‡          | Size3p4       | Modded (rare)|
+| 4.375m‡‡‡       | 48            |               | Modded (rare)|
+| 5m              | 48‡‡‡‡         | Size4         | Making History DLC |
 | 6.25m           | 48            | Size4p5       | Modded (rare) |
 | 7.5m            | 48            | Size5         | Modded (rare) |
 
-★ 1.875m was a very common community size before the Making History DLC introduced it officially.
+‡ 1.875m was a very common community size before the Making History DLC introduced it officially.
 
-★★ 4.25m was introduced in BDB, the unusual segment count of 36 was used to fit in with KSP2 standards with the expectation they would be ported :/
+‡‡ 4.25m was introduced in BDB, the unusual segment count of 36 was used to fit in with KSP2 standards with the expectation they would be ported :/
 
-★★★ The very close diameters of 4.375m and 4.25m exist due to a lack of coordination in this instance. Its a long and tragic tale.
+‡‡‡ The very close diameters of 4.375m and 4.25m exist due to a lack of coordination in this instance. Its a long and tragic tale.
 
-★★★★ 5m diameter parts was a common modded size before being officially introduced in the Making History DLC. The community standard had been 48 sides while Squad made the MH parts at 24 sides. It is strongly suggested to use the community standard of 48 sides.
+‡‡‡‡ 5m diameter parts was a common modded size before being officially introduced in the Making History DLC. The community standard had been 48 sides while Squad made the MH parts at 24 sides. It is strongly suggested to use the community standard of 48 sides.
 
 
 # Restock

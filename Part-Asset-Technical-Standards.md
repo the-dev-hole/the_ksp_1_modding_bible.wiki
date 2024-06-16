@@ -36,9 +36,9 @@ Blank boxes denote no data collected so far—contributions appreciated!
 | 3.75m           | 24            | Size3         | Rare |
 | 4.25m           | 36$$          | Size3p4       | Modded (rare)|
 | 4.375m$$$       | 48            |               | Modded (rare)|
-| 5m              | 48$$$$        | Size 4        | Making History DLC |
-| 6.25m           | 48            | Size 4p5      | Modded (rare) |
-| 7.5m            | 48            | Size 5.       | Modded (rare) |
+| 5m              | 48$$$$        | Size4         | Making History DLC |
+| 6.25m           | 48            | Size4p5       | Modded (rare) |
+| 7.5m            | 48            | Size5         | Modded (rare) |
 
 $ 1.875m was a very common community size before the Making History DLC introduced it officially.
 

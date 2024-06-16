@@ -28,7 +28,7 @@ Blank boxes denote no data collected so far—contributions appreciated!
 | 0.9375m         | 24            | size0p5       | Modded (BDB, KODS) |
 | 1.25m           | 24            | size1         | Stock |
 | 1.5m            | 24            | size1p2       | Modded (BDB Gemini) |
-| 1.675m          | 24            | size1p3       | Modded (Tantares Soyuz) |
+| 1.625m          | 24            | size1p3       | Modded (Tantares Soyuz) |
 | 1.875m          | 24            | size1p5       | Making History DLC\* |
 | 2.25m           | 24            | size1p8       | Modded (Tantares, Photon Corp SSRBs) |
 | 2.5m            | 24            | size2         | Stock |

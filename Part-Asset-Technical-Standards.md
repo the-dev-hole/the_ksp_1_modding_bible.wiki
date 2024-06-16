@@ -21,24 +21,27 @@ Blank boxes denote no data collected so far—contributions appreciated!
 
 ### Radial segment counts
 
-| Radial size    | Segment count | Bulkhead Profile | Usage |
+| Radial size    | Segment count | Bulkhead Profile | Usage (examples)|
 |----------------|---------------|----------------|---------------|
-| 0.3125m         | 24            | Size00        | Modded (rare) |
-| 0.625m          | 24            | Size0         | Stock |
-| 0.9375m         | 24            | Size0p5       | Modded (common) |
-| 1.25m           | 24            | Size1         | stock |
-| 1.5m            | 24            | Size1p2       | Modded (rare)|
-| 1.875m          | 24            | Size1p5       | Making History DLC\* |
-| 2.25m           | 24            |               | Modded (rare) |
-| 2.5m            | 24            | Size2         | Stock |
-| 3.125m          | 24            | Size2p5       | Modded (common) |
-| 3.5m            | 24            |               | Modded (rare) |
-| 3.75m           | 24            | Size3         | Rare |
-| 4.25m           | 36†           | Size3p4       | Modded (rare)|
-| 4.375m‡         | 48            |               | Modded (rare)|
-| 5m              | 48★          | Size4         | Making History DLC |
-| 6.25m           | 48            | Size4p5       | Modded (rare) |
-| 7.5m            | 48            | Size5         | Modded (rare) |
+| 0.3125m         | 24            | size00        | Modded (BDB) |
+| 0.625m          | 24            | size0         | Stock |
+| 0.9375m         | 24            | size0p5       | Modded (BDB, KODS) |
+| 1.25m           | 24            | size1         | Stock |
+| 1.5m            | 24            | size1p2       | Modded (BDB Gemini) |
+| 1.675m          | 24            | size1p3       | Modded (Tantares Soyuz) |
+| 1.875m          | 24            | size1p5       | Making History DLC\* |
+| 2.25m           | 24            | size1p8       | Modded (Tantares, Photon Corp SSRBs) |
+| 2.5m            | 24            | size2         | Stock |
+| 3.125m          | 24            | size2p5       | Modded (BDB, ORANGES, KODS) |
+| 3.5m            | 24            |               | Modded (uncommon use) |
+| 3.75m           | 24            | size3         | Stock |
+| 4.25m           | 36†           | size3p4       | Modded (BDB)|
+| 4.375m‡         | 48            |               | Modded (uncommon use) |
+| 5m              | 48★          | size4         | Making History DLC |
+| 6.25m           | 48            | size4p5/size5 | Modded (BDB/Tantares) |
+| 7.5m            | 48            | size5/size6 | Modded (NFLV/Tantares) |
+
+Note: Some bulkhead profile standards break down at large sizes, sometimes being "next logical size up" vs the standard set by stock sizes 1-4 of "multiples of 1.25"
 
 \* 1.875m was a very common community size before the Making History DLC introduced it officially.
 

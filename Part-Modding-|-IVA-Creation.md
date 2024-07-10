@@ -17,3 +17,26 @@ The rotation container object:
 The actual mesh of the IVA:
 ![image](https://github.com/the-dev-hole/the_ksp_1_modding_bible/assets/17407129/e8f74fde-a11c-4064-b6f2-1aa44e0ece0b)
 
+
+## Layer
+All meshes need to be on the "Kerbals" layer, layer 16.
+![image](https://github.com/the-dev-hole/the_ksp_1_modding_bible/assets/17407129/b0a146cc-7da1-47b8-94d4-1856ed1208e0)
+
+## Props
+Props can be spawned from the part tools window (tools > KSP Part Tools). The need to be a child of the rotation container object.
+
+![image](https://github.com/the-dev-hole/the_ksp_1_modding_bible/assets/17407129/3f502b1e-acf7-42cc-b226-b6e16cdd0036)
+
+
+## Export
+The mesh of the IVA is exported like any standard part mesh, with part tools.
+To export the props, you need to copy an internal space script from one of the existing IVAs (you can spawn these from part tools with the "Spaces" tab)
+
+![image](https://github.com/the-dev-hole/the_ksp_1_modding_bible/assets/17407129/787c30e4-54f2-42f8-9a67-bc0462be7815)
+
+
+This script will export a prop config to the directory set:
+
+![image](https://github.com/the-dev-hole/the_ksp_1_modding_bible/assets/17407129/a663a7b8-c3f6-4504-9593-f67deb0bd96e)
+
+

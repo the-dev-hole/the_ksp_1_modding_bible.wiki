@@ -5,7 +5,7 @@ You make mods for KSP 1 by having a really good idea, then somebody makes it for
 ## 🚀 Part Modding
 ### 🔧 Modding Techniques
 - [Simple Cloth Sim Breakdown](https://github.com/the-dev-hole/the_ksp_1_modding_bible/wiki/Simple-Cloth-Sim-Breakdown)
-- [SAF Fairings](https://github.com/the-dev-hole/the_ksp_1_modding_bible/wiki/Simple-Adjustable-Fairings-(SAF))
+- [SAF Fairings](https://github.com/the-dev-hole/the_ksp_1_modding_bible/wiki/Part-Modding-%7C-Simple-Adjustable-Fairings-(SAF))
 
 ### ⚖️ Balancing
 - [General Stockalike Part Balancing](https://github.com/the-dev-hole/the_ksp_1_modding_bible/wiki/General-Stockalike-Part-Balancing)

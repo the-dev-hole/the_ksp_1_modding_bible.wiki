@@ -20,7 +20,7 @@ You make mods for KSP 1 by having a really good idea, then somebody makes it for
 - [Part Asset Technical Standards](https://github.com/the-dev-hole/the_ksp_1_modding_bible/wiki/Part-Asset-Technical-Standards)
 
 ## 🧩 Plugin Modding
--
+- [Shader Compilation](https://github.com/the-dev-hole/the_ksp_1_modding_bible/wiki/Shader-Compilation)
 
 ## 🌐 Planet Modding
 - [Basic Kopernicus Planet](https://github.com/the-dev-hole/the_ksp_1_modding_bible/wiki/Basic-Kopernicus-Planet)

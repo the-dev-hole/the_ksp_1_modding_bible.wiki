@@ -36,3 +36,5 @@ If you do not, add them via Browser by dragging assets into the bundle or right-
 Navigate to the "Build" tab and click "Build" at the bottom.
 
 In a folder browser, find the folder "[Your Project]/AssetBundles/StandaloneWindows" if you used the default export location (this could be different based on your OS). There should be a file with the same name as your AssetBundle and no file extension. This is the bundle that must be loaded into the game.
+
+To see how to get the shader into KSP, see [the next guide](https://github.com/the-dev-hole/the_ksp_1_modding_bible/wiki/Adding-Custom-Shaders).

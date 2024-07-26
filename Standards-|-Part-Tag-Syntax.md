@@ -1,4 +1,3 @@
-Tags can have prefixes.
 
     ? : The tag and the search term need to be exactly the same.
     [ : The search term starts with the tag.

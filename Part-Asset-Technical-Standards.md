@@ -32,7 +32,7 @@ Blank boxes denote no data collected so far—contributions appreciated!
 | 1.875m          | 24            | size1p5       | Making History DLC\* |
 | 2.25m           | 24            | size1p8       | Modded (Tantares, Photon Corp SSRBs) |
 | 2.5m            | 24            | size2         | Stock |
-| 2.75m            | 24            | size2 p2        | Modded (Boring Crew Services)|
+| 2.75m            | 24            | size2p2        | Modded (Boring Crew Services)|
 | 3.125m          | 24            | size2p5       | Modded (BDB, ORANGES, KODS) |
 | 3.5m            | 24            |               | Modded (uncommon use) |
 | 3.75m           | 24            | size3         | Stock |

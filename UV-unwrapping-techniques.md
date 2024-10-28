@@ -22,7 +22,12 @@ A better way is to first UV unwrap with **project from view**, select an active 
 
 https://github.com/the-dev-hole/the_ksp_1_modding_bible/assets/8596816/24180634-66f2-4a00-bb4a-a01dd4da4d9e
 
-* **Easier method**: Some of the suggested addons mentioned at the top of the page such as UV toolkit or Textools have a 1 click UV rectify button. You can simply unwrap using the standard unwrap method after marking seams, select the UV island and click rectify. Do note that rectifying only works if the UV map consists entirely of quads. If you intend to say make lots of boolean cuts that could produce ngons, it may be advisable to unwrap and rectify the UV before applying the boolean modifiers.
+* **Easier method with addons**: Some of the suggested addons mentioned at the top of the page such as UV toolkit or Textools have a 1 click UV rectify button. You can simply unwrap using the standard unwrap method after marking seams, select the UV island and click rectify. Do note that rectifying only works if the UV map consists entirely of quads. If you intend to say make lots of boolean cuts that could produce ngons, it may be advisable to unwrap and rectify the UV before applying the boolean modifiers.
+
+
+https://github.com/user-attachments/assets/b00cde41-e40f-4f55-9f21-044cad2ddfaf
+
+
 
 # Unwrapping rings
 

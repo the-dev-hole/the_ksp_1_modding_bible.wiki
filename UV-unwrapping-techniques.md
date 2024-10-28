@@ -22,6 +22,8 @@ A better way is to first UV unwrap with **project from view**, select an active 
 
 https://github.com/the-dev-hole/the_ksp_1_modding_bible/assets/8596816/24180634-66f2-4a00-bb4a-a01dd4da4d9e
 
+* **Easier method**: Some of the suggested addons mentioned at the top of the page such as UV toolkit or Textools have a 1 click UV rectify button. You can simply unwrap using the standard unwrap method after marking seams, select the UV island and click rectify. Do note that rectifying only works if the UV map consists entirely of quads. If you intend to say make lots of boolean cuts that could produce ngons, it may be advisable to unwrap and rectify the UV before applying the boolean modifiers.
+
 # Unwrapping rings
 
 A similar technique to above can be used for circular arrangement of faces. Here, a mounting ring is projected from view; a face is then squared off, and with that face selected as active, **follow active quads** is used to convert the circular UV map into a very workable rectangular strip:

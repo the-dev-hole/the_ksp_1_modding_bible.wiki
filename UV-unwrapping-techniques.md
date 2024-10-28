@@ -5,6 +5,7 @@ A compendium of UV unwrapping techniques useful for creating clean, workable UV 
 Blender is by far the most popular 3D modelling software of choice for most KSP modders. However, its default UV manipulation tools can be a bit lackluster. It is highly recommended to use the following add-ons to which will make your UV unwrapping experience much more pleasant.
 
 * TexTools https://github.com/franMarz/TexTools-Blender/releases
+* UV Toolkit https://github.com/oRazeD/UVToolkit
 * TexelDensityChecker (pay what you want, can be zero) https://mrven.gumroad.com/l/CEIOR
 
 # Unwrapping cylinders

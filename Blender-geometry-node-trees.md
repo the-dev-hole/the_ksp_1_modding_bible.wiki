@@ -41,21 +41,6 @@ Create clean pipes with controllable curves. Perfect for engine parts!
 ## Tips
 * If you're using a curve vertex group, the weight value of each value acts as a multiplier for the curve radius. For example, if your **max curve radius** is 5cm, vertices with a weight value of 0.5 will have a curve radius of 2.5cm.
 
-## Bevel Weights Version
-
-**Download**: [📄Kavs pipe maker bevel weights.blend](../blob/main/Files/Kavs%20pipe%20maker%20bevel%20weights.blend)
-
-This version gives you more control over the individual bends but is a little slower to work with. 
-
-Start by appending the node group to a mesh made by extruding a vertex as before. However this time place a bevel modifier set to ``Vertex`` mode and limit method to ``Weight`` and place the modifier **above ** the geometry node modifier.
-
-![image](https://github.com/user-attachments/assets/1feb57bb-dce0-4f77-9fb1-a05d057bed83)
-
-Select your mesh, and in vertex select mode within edit mode, chose individual vertices and give them a weight ``in Item>Vertex Data`` in the n panel. For the largest curve you want, give the vertex a weight of 1 and adjust the bevel amount in the bevel modifier. For tighter bends, simply give those vertices a lower bevel weight.
-
-![image](https://github.com/user-attachments/assets/39648cb7-bc78-488e-b0ec-7bbf00fa7884)
-
-
 # Strut maker
 
 <img width="640" alt="blender_qmPhS6j3dG" src="https://github.com/the-dev-hole/the_ksp_1_modding_bible/assets/8596816/44bfbc5f-efdd-433f-8679-5c13941c587d">

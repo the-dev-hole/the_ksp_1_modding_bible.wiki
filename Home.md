@@ -6,6 +6,7 @@ You make mods for KSP 1 by having a really good idea, then somebody makes it for
 
 ### 📲 Software Guides
 - [Quick Start Guide: Unity & Part Tools](https://github.com/the-dev-hole/the_ksp_1_modding_bible/wiki/Quick-Start-Guide:-Unity-&-Part-Tools)
+- [Exporting Models from Blender to Unity](https://github.com/the-dev-hole/the_ksp_1_modding_bible/wiki/Exporting-Models-from-Blender-to-Unity)
 
 ### 🔧 Modding Techniques
 - [Simple Cloth Sim Breakdown](https://github.com/the-dev-hole/the_ksp_1_modding_bible/wiki/Simple-Cloth-Sim-Breakdown)

@@ -3,6 +3,10 @@ You make mods for KSP 1 by having a really good idea, then somebody makes it for
 
 # Directory
 ## 🚀 Part Modding
+
+### 📲 Software Guides
+- [Quick Start Guide: Unity & Part Tools](https://github.com/the-dev-hole/the_ksp_1_modding_bible/wiki/Quick-Start-Guide:-Unity-&-Part-Tools)
+
 ### 🔧 Modding Techniques
 - [Simple Cloth Sim Breakdown](https://github.com/the-dev-hole/the_ksp_1_modding_bible/wiki/Simple-Cloth-Sim-Breakdown)
 - [SAF Fairings](https://github.com/the-dev-hole/the_ksp_1_modding_bible/wiki/Part-Modding-%7C-Simple-Adjustable-Fairings-(SAF))

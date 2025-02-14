@@ -12,7 +12,7 @@ Before exporting, parent all objects in the part to an empty. Rotate the empty s
 
 When exporting an FBX (in Blender, **File > Export > FBX (.fbx)**), use the following settings:
 
-<img width="280" alt="blender_jRLW0oBe97" src="https://github.com/user-attachments/assets/18a003ce-dd6c-46ee-b6bb-8eefbd370eba" />
+<img width="280" alt="blender_5v4XqV3LtX" src="https://github.com/user-attachments/assets/adc32690-a09d-4bd3-8343-ee778099e56e" />
 
 * **Transform/Scale** set to **1.0**.
 * **Transform/Apply Scalings** set to **FBX Units Scale**.

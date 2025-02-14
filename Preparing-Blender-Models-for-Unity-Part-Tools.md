@@ -28,6 +28,11 @@ When exporting an FBX (in Blender, **File > Export > FBX (.fbx)**), use the foll
 * **Transform/Use Space Transform** enabled.
 * **Transform/Apply Transform** disabled.
 
+For animations:
+
+* **Animation/NLA Strips** disabled.
+* **Animation/All Actions** disabled.
+
 These settings should result in a correctly oriented and scale model with proper hierarchy in Unity.
 
 Blender unfortunately doesn't remember these settings between sessions, so it's recommended you save an **operator preset** in that export dialog. In future you'd be able to simply select that preset to load all these settings again.

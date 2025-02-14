@@ -6,6 +6,8 @@ Unity has the ability to use .blend files directly as an asset. However, this ca
 
 Exporting FBXes directly without configuring the export properly can lead to issues with scaling and rotations. Luckily, the export settings are straightforward and simple to set up.
 
+# Export Process
+
 Before exporting, parent all objects in the part to an empty. Rotate the empty such that its positive Y-axis is facing upwards: usually rotating 90 degrees on the global X axis is enough. Setting the empty's **Display As** mode to **Arrows** can aid orientation.
 
 <img width="640" alt="blender_iN4Kxnq8tU" src="https://github.com/user-attachments/assets/fcaa5b1c-018c-4ac0-9b24-bc9ef3c7dd9e" />

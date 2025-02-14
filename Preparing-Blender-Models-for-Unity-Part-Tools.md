@@ -1,3 +1,5 @@
+# Exporting as FBX
+
 Unity has the ability to use .blend files directly as an asset. However, this can be problematic with certain object hierarchies in the file and is generally discouraged. A better method that allows for more control is to export the model as an FBX first, but this itself comes with the challenge of coordinate systems:
 
 * Blender is Z-up, whereas Unity is Y-up.
@@ -6,11 +8,13 @@ Unity has the ability to use .blend files directly as an asset. However, this ca
 
 Exporting FBXes directly without configuring the export properly can lead to issues with scaling and rotations. Luckily, the export settings are straightforward and simple to set up.
 
-# Export Process
+## Model preparation
 
 Before exporting, parent all objects in the part to an empty. Rotate the empty such that its positive Y-axis is facing upwards: usually rotating 90 degrees on the global X axis is enough. Setting the empty's **Display As** mode to **Arrows** can aid orientation.
 
 <img width="640" alt="blender_iN4Kxnq8tU" src="https://github.com/user-attachments/assets/fcaa5b1c-018c-4ac0-9b24-bc9ef3c7dd9e" />
+
+## FBX export settings
 
 When exporting an FBX (in Blender, **File > Export > FBX (.fbx)**), use the following settings:
 

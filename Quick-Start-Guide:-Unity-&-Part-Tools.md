@@ -24,7 +24,7 @@ In the Unity Hub, ensure the version of Unity is correct (2019.4.18f1), and crea
 
 Courtesy of [Well's guide](https://discord.com/channels/206181796164009984/206472058228572162/1114261274356875274), we need to roll back a dependency used by Part Tools. First, download the [TextMeshPro 1.0.56](https://archive.org/download/text-mesh-pro-release-1.0.56.2017.3.0b-2-dll-only/TextMesh_Pro_-_Release_1.0.56.2017.3.0b2_dll_only.unitypackage) asset package.
 
-In Unity Editor, uninstall the built-in TextMeshPro package by going to **Window > Package Manager**, finding **TextMeshPro** and uninstalling it. Once uninstallation is complete, go to **File > Import Package > Custom package...** and import the TextMeshPro package downloaded from the above link.
+In Unity Editor, uninstall the built-in TextMeshPro package by going to **Window > Package Manager**, finding **TextMeshPro** and uninstalling it. Once uninstallation is complete, go to **Assets > Import Package > Custom package...** and import the TextMeshPro package downloaded from the above link.
 
 
 ## 5. Import the PartTools package.

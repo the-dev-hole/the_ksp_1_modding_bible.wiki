@@ -29,7 +29,7 @@ In Unity Editor, uninstall the built-in TextMeshPro package by going to **Window
 
 ## 5. Import the PartTools package.
 
-In Unity, go to **File > Import Package > Custom package...** and select to the extracted `PartTools_PackageForModders.unitypackage` item. Import all assets when prompted. If errors appear, double-check your TextMeshPro package as per step 4.
+In Unity, go to **Assets > Import Package > Custom package...** and select to the extracted `PartTools_PackageForModders.unitypackage` item. Import all assets when prompted. If errors appear, double-check your TextMeshPro package as per step 4.
 
 In the Assets window, navigate to **📂Assets/Plugins/KSPAssets** and select **KSPAssetCompiler.dll**. With the file selected, use the Inspector window to check if **Validate References** is disabled. If it is ticked, untick it.
 
